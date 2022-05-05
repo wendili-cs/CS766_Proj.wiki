@@ -1,4 +1,9 @@
-Welcome to our CS766 project webpage! This is a project named "A Robust License Plate Recognition System based on Domain Adaptation".
+# Background
+Vehicle license plate recognition is of strong practical value. The most critical step in the recognition process is character identification.
 
-You can try our system demo here: https://share.streamlit.io/wendili-cs/cs766_proj/main/st_interface.py
+In general, the environment where a classifier works is diversified and different from the environment of training. For example, a plate recognition classifier may be trained on a sunny day and used on a rainy day, or even a snowy night. It means the training environment is usually different from the inference environment. Thus, a strong generalization capability is essential for a good classifier.
 
+Thus, the difference between the training environment and the inference environment harms the performance of the recognition model.
+
+# Dataset
+$a_1$

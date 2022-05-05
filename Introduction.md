@@ -5,5 +5,5 @@ In general, the environment where a classifier works is diversified and differen
 
 Thus, the difference between the training environment and the inference environment harms the performance of the recognition model.
 
-# Dataset
-$a_1$
+# Building Dataset
+We collect data from the Chinese City Parking Dataset (CCPD), which is a large and comprehensive license plate dataset. The original dataset contains images with labeled bounding boxes.

@@ -6,4 +6,4 @@ Our code can be accessed here: https://github.com/wendili-cs/CS766_Proj
 
 You can try our system demo here: https://share.streamlit.io/wendili-cs/cs766_proj/main/st_interface.py
 
-Our presentation slides can be accessed here: https://github.com/wendili-cs/CS766_Proj/blob/main/A%20Robust%20License%20Plate%20Recognition%20System%20based%20on%20Domain%20Adaptation.pdf
+Our presentation slides can be accessed here: https://github.com/wendili-cs/CS766_Proj/blob/main/A_Robust_License_Plate_Recognition_System_slides.pdf
